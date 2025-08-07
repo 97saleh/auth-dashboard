@@ -4,9 +4,9 @@
   align-items: center;
   justify-content: center;
   background-image: url('/img/img100.jpeg');
-  background-repeat: no-repeat; 
-  background-size: cover;       
-  background-position: center;  
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
   padding: 2rem;
 
   .card {
@@ -37,6 +37,7 @@
       background-color: crimson;
       color: white;
       border-radius: 8px;
+      font-family: inherit;
       cursor: pointer;
       transition: background-color 0.2s;
 

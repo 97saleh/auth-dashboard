@@ -12,3 +12,4 @@ export default function Button({ loading, children, ...rest }: ButtonProps) {
     </button>
   );
 }
+ 

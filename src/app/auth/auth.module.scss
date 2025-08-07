@@ -1,6 +1,6 @@
 .authpage {
     display: flex;
-    background-color: #94afc9;
+    background-color: #ffffff;
 
     .rightSide {
        display: flex;
@@ -26,4 +26,18 @@
         flex-grow: 1;
     }
 
+     @media (max-width: 768px) {
+    flex-direction: column;
+
+    .leftSide {
+     width: 0;
+    }
+
+    .rightSide {
+      width: 100%;
+    }
+  }
+
+
 }
+
